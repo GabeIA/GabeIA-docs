@@ -1,0 +1,21 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Dependencies/build outputs
+node_modules/
+dist/
+build/
+.next/
+.cache/
+
+# Environment
+.env
+.env.*
+!.env.example
+

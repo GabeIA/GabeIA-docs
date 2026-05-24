@@ -1,0 +1,103 @@
+- name: type:epic
+  color: "5319e7"
+  description: Agrupa uma capacidade maior do produto
+- name: type:feature
+  color: "1d76db"
+  description: Funcionalidade entregavel
+- name: type:story
+  color: "0e8a16"
+  description: Comportamento especifico de usuario
+- name: type:task
+  color: "c5def5"
+  description: Trabalho tecnico ou operacional
+- name: type:bug
+  color: "d73a4a"
+  description: Comportamento incorreto
+- name: type:adr-proposal
+  color: "fbca04"
+  description: Proposta de decisao tecnica ou operacional
+- name: type:review
+  color: "006b75"
+  description: Revisao de entrega
+- name: type:handoff
+  color: "bfd4f2"
+  description: Transferencia entre squads
+- name: type:release
+  color: "0052cc"
+  description: Preparacao de entrega
+- name: type:question
+  color: "d4c5f9"
+  description: Duvida bloqueante
+- name: squad:product
+  color: "fef2c0"
+  description: Squad de Produto
+- name: squad:architecture
+  color: "fef2c0"
+  description: Squad de Arquitetura
+- name: squad:engineering
+  color: "fef2c0"
+  description: Squad de Engenharia
+- name: squad:data
+  color: "fef2c0"
+  description: Squad de Dados
+- name: squad:workflow
+  color: "fef2c0"
+  description: Squad de Workflow
+- name: squad:quality
+  color: "fef2c0"
+  description: Squad de Qualidade
+- name: squad:security
+  color: "fef2c0"
+  description: Squad de Seguranca
+- name: squad:devops
+  color: "fef2c0"
+  description: Squad de DevOps
+- name: squad:observability
+  color: "fef2c0"
+  description: Squad de Observabilidade
+- name: squad:documentation
+  color: "fef2c0"
+  description: Squad de Documentacao
+- name: status:backlog
+  color: "eeeeee"
+  description: Item conhecido
+- name: status:refinement
+  color: "eeeeee"
+  description: Item em refinamento
+- name: status:ready
+  color: "0e8a16"
+  description: Pronto para execucao
+- name: status:in-progress
+  color: "1d76db"
+  description: Em execucao
+- name: status:blocked
+  color: "d73a4a"
+  description: Bloqueado
+- name: status:in-review
+  color: "fbca04"
+  description: Em revisao
+- name: status:qa
+  color: "006b75"
+  description: Em validacao de qualidade
+- name: status:security-review
+  color: "b60205"
+  description: Em revisao de seguranca
+- name: status:done
+  color: "0e8a16"
+  description: Concluido
+- name: status:wont-do
+  color: "ffffff"
+  description: Encerrado sem execucao
+- name: priority:p0
+  color: "b60205"
+  description: Critico
+- name: priority:p1
+  color: "d93f0b"
+  description: Alto
+- name: priority:p2
+  color: "fbca04"
+  description: Medio
+- name: priority:p3
+  color: "c2e0c6"
+  description: Baixo
+

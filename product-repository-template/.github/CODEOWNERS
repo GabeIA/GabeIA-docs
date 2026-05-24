@@ -1,0 +1,24 @@
+# CODEOWNERS base para produtos Gabe IA.
+# Substitua handles ficticios pelos times reais da organizacao GitHub.
+
+* @GabeIA/engineering
+
+/.github/ @GabeIA/devops
+/docs/adr/ @GabeIA/architecture @GabeIA/documentation
+/docs/product/ @GabeIA/product
+/docs/architecture/ @GabeIA/architecture
+/docs/releases/ @GabeIA/devops @GabeIA/product
+/.gabeia/ @GabeIA/architecture @GabeIA/documentation
+
+# Exemplos para repositorios com codigo.
+# /src/ @GabeIA/engineering
+# /src/app/ @GabeIA/engineering
+# /src/server/ @GabeIA/engineering
+# /infra/ @GabeIA/devops
+# /terraform/ @GabeIA/devops
+# /k8s/ @GabeIA/devops
+# /migrations/ @GabeIA/data
+# /temporal/ @GabeIA/workflow
+# /observability/ @GabeIA/observability
+# /security/ @GabeIA/security
+
